@@ -25,5 +25,5 @@ jobs:
 
     - name: Ejecutar pruebas con Pytest
       run: |
-        cd Sena
-        pytest apl/tests.py --ds=config.settings
+        cd app
+        pytest app/tests.py --ds=config.settings
