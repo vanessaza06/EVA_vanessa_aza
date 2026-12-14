@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    command:
+      - sh
+      - -c
+      - python manage.py migrate --run-syncdb --fake-initial && exec python manage.py runserver 0.0.0.0:8000
+    environment:
+      DJANGO_DEBUG: "${DJANGO_DEBUG:-True}"
+      DJANGO_SECRET_KEY: "${DJANGO_SECRET_KEY:-django-insecure-local-docker-only}"
+      DJANGO_ALLOWED_HOSTS: "${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1}"
+      DJANGO_USE_SQLITE: "${DJANGO_USE_SQLITE:-True}"
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+ 

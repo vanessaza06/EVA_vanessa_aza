@@ -8,12 +8,6 @@ db.sqlite3-journal
 media/
 
 # ==========================
-# MIGRACIONES
-# ==========================
-**/migrations/*.py
-!**/migrations/__init__.py
-
-# ==========================
 # PYTHON
 # ==========================
 __pycache__/

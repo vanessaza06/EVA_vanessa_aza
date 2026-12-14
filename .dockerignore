@@ -1,4 +1,7 @@
 .git
+.env
+.env.*
+!.env.example
 .venv
 venv
 env
@@ -7,3 +10,8 @@ __pycache__/
 *.pyc
 db.sqlite3
 .DS_Store
+backups/
+*.sql
+*.xlsx
+*.log
+media/
